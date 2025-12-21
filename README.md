@@ -1,7 +1,12 @@
 ## Hello, I'm Andresa 👋
 
-📊 Digital Marketing & Data professional focused on growth, content strategy, and automation  
+📊 Growth Marketing professional with a strong affinity for Analytics.
 
-📍 Based in Brazil
+🎓 Graduate Degree in Data Science (2025 - in progress)
 
-📫 Reach me at: andresakmr@gmail.com
+## Tools
+**Languages**: Python, SQL, DAX, R
+
+**Python Libraries**: Pandas, Numpy, Seaborn, Matplotlib, Scikit-learn
+
+

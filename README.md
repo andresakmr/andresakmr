@@ -1,12 +1,15 @@
 ## Hello, I'm Andresa 👋
 
-📊 Growth Marketing professional with a strong affinity for Analytics.
+AI Content Analyst with a postgraduate degree in Data Science, now building automation for SEO and content operations.
 
-🎓 Graduate Degree in Data Science (2025 - in progress)
+## What I work with
 
-## Tools
-**Languages**: Python, SQL, DAX, R
+**Automation and QA:** Python, pytest, Playwright, REST APIs, Git
 
-**Python Libraries**: Pandas, Numpy, Seaborn, Matplotlib, Scikit-learn
+**Content and SEO:** WordPress, Markdown, on-page SEO checks
+
+**Data:** SQL, Pandas, NumPy, Scikit-learn, Seaborn, Matplotlib, R, DAX
+
+**Environment:** Docker, VS Code, PowerShell
 
 
